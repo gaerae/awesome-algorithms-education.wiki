@@ -1,4 +1,4 @@
-# Awesome Algorithms
+#### Awesome Algorithms
 
 * [[home]]
 * country
